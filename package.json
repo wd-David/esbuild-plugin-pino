@@ -43,7 +43,7 @@
   ],
   "devDependencies": {
     "@biomejs/biome": "^2.1.4",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.5",
     "esbuild": "0.28.2",
     "execa": "9.6.1",
     "nodemon": "3.1.14",
@@ -53,7 +53,7 @@
     "pkgroll": "2.29.1",
     "standard-version": "9.5.0",
     "thread-stream": "3.2.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "5.9.3",
     "vitest": "3.2.7"
   },
